@@ -9,15 +9,13 @@ import { about, brief, contact, links, profile } from "@/content/site";
 import { formatDate, getJournal, plainTitle } from "@/lib/journal";
 import { getWork } from "@/lib/work";
 
-export const metadata: Metadata = {
-  title: "Quick read",
-  description: `${profile.name} in a minute: ${profile.intro}`,
-  alternates: { canonical: "/brief" },
-};
+// The default view. Title and description fall back to the root layout's.
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 /**
- * The quick read: the whole site on one calm page, for a 30-second skim.
- * Lives outside `(site)`, so it has no pen line, intro, smooth scroll or site nav; it brings its own header.
+ * The quick read, and the site's default view at `/`: everything on one calm page, for a 30-second skim.
+ * The full home lives at `/home`; `/brief` redirects here. Outside `(site)`, so it has no pen line, intro,
+ * smooth scroll or site nav; it brings its own header.
  */
 export default async function Brief() {
   const [work, posts] = await Promise.all([getWork(), getJournal()]);
@@ -46,7 +44,7 @@ export default async function Brief() {
       </a>
 
       <header className="relative mx-auto flex w-full max-w-[65rem] items-center justify-between gap-3 px-(--page-pad) py-4">
-        <Link href="/brief" className="font-semibold tracking-tight">
+        <Link href="/" className="font-semibold tracking-tight">
           {profile.name}
         </Link>
         <div className="flex items-center gap-2">
@@ -181,7 +179,7 @@ export default async function Brief() {
             <span>
               © <Year /> {profile.name}
             </span>
-            <Link href="/" className="font-semibold underline decoration-current/30 underline-offset-4 hover:decoration-current">
+            <Link href="/home" className="font-semibold underline decoration-current/30 underline-offset-4 hover:decoration-current">
               See the full site
             </Link>
           </p>

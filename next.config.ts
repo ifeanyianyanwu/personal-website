@@ -9,6 +9,10 @@ const nextConfig: NextConfig = {
     agentUpgrade: "security",
   },
   pageExtensions: ["ts", "tsx", "mdx"],
+  // The quick read moved from /brief to /, the default view. Temporary, so the default can change again.
+  async redirects() {
+    return [{ source: "/brief", destination: "/", permanent: false }];
+  },
   turbopack: {
     rules: {
       "*.css": {
