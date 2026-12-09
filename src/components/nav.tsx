@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import { nav, profile } from "@/content/site";
+import { ViewSwitch } from "@/components/view-switch";
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -42,11 +43,14 @@ export function Nav() {
           <span aria-hidden>{profile.initials}</span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-8 md:flex">
-          {/* The current path is URL data, so it streams in; the shell shows the same links unmarked. */}
-          <Suspense fallback={<DesktopLinks pathname="" />}>
-            <CurrentDesktopLinks />
-          </Suspense>
+        <div className="hidden items-center gap-3 md:flex">
+          <nav aria-label="Main" className="mr-5 flex items-center gap-8 lg:mr-8">
+            {/* The current path is URL data, so it streams in; the shell shows the same links unmarked. */}
+            <Suspense fallback={<DesktopLinks pathname="" />}>
+              <CurrentDesktopLinks />
+            </Suspense>
+          </nav>
+          <ViewSwitch current="full" />
           <ThemeToggle />
           <Link
             href="#contact"
@@ -54,7 +58,7 @@ export function Nav() {
           >
             Work with me
           </Link>
-        </nav>
+        </div>
 
         <div className="flex items-center gap-2 md:hidden">
           <ThemeToggle />
@@ -72,24 +76,27 @@ export function Nav() {
       </div>
 
       {open && (
-        <nav id="mobile-menu" aria-label="Mobile" className="container-page pb-8 md:hidden">
-          <ul className="flex flex-col">
-            {nav.map((item) => (
-              <li key={item.href} className="border-b border-line">
-                <Link href={item.href} onClick={() => setOpen(false)} className="text-headline block py-4">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link
-            href="#contact"
-            onClick={() => setOpen(false)}
-            className="mt-6 inline-flex h-12 items-center rounded-full bg-cta px-6 font-medium text-cta-fg"
-          >
-            Work with me
-          </Link>
-        </nav>
+        <div id="mobile-menu" className="container-page pb-8 md:hidden">
+          <ViewSwitch current="full" onNavigate={() => setOpen(false)} className="mt-2 mb-2" />
+          <nav aria-label="Mobile">
+            <ul className="flex flex-col">
+              {nav.map((item) => (
+                <li key={item.href} className="border-b border-line">
+                  <Link href={item.href} onClick={() => setOpen(false)} className="text-headline block py-4">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="#contact"
+              onClick={() => setOpen(false)}
+              className="mt-6 inline-flex h-12 items-center rounded-full bg-cta px-6 font-medium text-cta-fg"
+            >
+              Work with me
+            </Link>
+          </nav>
+        </div>
       )}
     </header>
   );
@@ -97,7 +104,7 @@ export function Nav() {
 
 // Icons swap via the `dark:` variant so server and client markup always match.
 // Starts on the device setting; a tap that lands back on it returns to "system" so the site follows the device again.
-function ThemeToggle() {
+export function ThemeToggle() {
   const { resolvedTheme, systemTheme, setTheme } = useTheme();
   const toggle = () => {
     const next = resolvedTheme === "dark" ? "light" : "dark";

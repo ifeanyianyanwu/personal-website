@@ -47,6 +47,9 @@ export function Hero() {
           ))}
         </ul>
         <SplitText as="h1" className="text-display text-[clamp(3.75rem,6.6vw,6.5rem)]! leading-[0.88]!" text={profile.headline.lead} accent={profile.headline.accent} afterIntro />
+        <Reveal delay={0.2}>
+          <p className="text-lede max-w-[34ch] text-muted">{profile.lede}</p>
+        </Reveal>
         <Reveal delay={0.3} className="flex flex-wrap gap-3">
           <ButtonLink href="#contact">Work with me</ButtonLink>
           <ButtonLink href="#work" variant="secondary">

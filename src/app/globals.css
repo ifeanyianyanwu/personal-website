@@ -65,6 +65,7 @@
   --mist: var(--color-sky-200);
   --mist-fg: var(--color-sky-900);
   --plot: var(--color-sky-500);
+  --hl: var(--color-sky-300);
   color-scheme: light;
 }
 
@@ -82,6 +83,7 @@
   --mist: #26384a;
   --mist-fg: var(--color-sky-100);
   --plot: var(--color-sky-300);
+  --hl: var(--color-sky-700);
   color-scheme: dark;
 }
 
@@ -138,6 +140,20 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 500;
+}
+/* Quick read links: a baby blue highlighter stroke under the words that fills on hover. */
+@utility link-hl {
+  color: var(--fg);
+  font-weight: 600;
+  text-decoration: none;
+  padding-inline: 2px;
+  background-image: linear-gradient(transparent 58%, var(--hl) 58%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color 0.2s;
+  &:hover {
+    background-color: var(--hl);
+  }
 }
 @utility text-hand {
   font-family: var(--font-hand);
