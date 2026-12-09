@@ -38,7 +38,7 @@ export function Nav() {
       }`}
     >
       <div className="container-page flex h-16 items-center justify-between">
-        <Link href="/" aria-label={`${profile.name}, home`} className="inline-flex items-center gap-2.5 font-semibold tracking-tight">
+        <Link href="/home" aria-label={`${profile.name}, home`} className="inline-flex items-center gap-2.5 font-semibold tracking-tight">
           <DiceMark />
           <span aria-hidden>{profile.initials}</span>
         </Link>

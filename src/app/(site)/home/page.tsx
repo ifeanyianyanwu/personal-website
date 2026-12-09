@@ -6,7 +6,7 @@ import { Work } from "@/components/home/work";
 import { Marquee } from "@/components/ui";
 import { marquee } from "@/content/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = { alternates: { canonical: "/home" } };
 
 export default function Home() {
   return (

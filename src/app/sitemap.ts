@@ -7,7 +7,7 @@ import { getCaseStudies } from "@/lib/work";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [studies, posts] = await Promise.all([getCaseStudies(), getJournal()]);
   return [
-    ...["", "/work", "/about", "/journal", "/brief"].map((path) => ({ url: `${siteUrl}${path}` })),
+    ...["", "/home", "/work", "/about", "/journal"].map((path) => ({ url: `${siteUrl}${path}` })),
     ...studies.map((s) => ({ url: `${siteUrl}/work/${s.slug}` })),
     ...posts.map((p) => ({ url: `${siteUrl}/journal/${p.slug}`, lastModified: p.date })),
   ];

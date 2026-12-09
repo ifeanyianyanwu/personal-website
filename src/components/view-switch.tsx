@@ -1,12 +1,12 @@
 import Link from "next/link";
 
 const views = [
-  { key: "full", label: "Full site", short: "Full", href: "/" },
-  { key: "brief", label: "Quick read", short: "Quick", href: "/brief" },
+  { key: "full", label: "Full site", short: "Full", href: "/home" },
+  { key: "brief", label: "Quick read", short: "Quick", href: "/" },
 ] as const;
 
 /**
- * Switches between the full site and the one-page quick read (/brief).
+ * Switches between the full site (home at /home) and the one-page quick read, the default view at /.
  * It marks a mode, not a page, so the active link gets `aria-current="true"`.
  * `compact` shortens the labels below `sm` (the /brief header on a phone).
  */
