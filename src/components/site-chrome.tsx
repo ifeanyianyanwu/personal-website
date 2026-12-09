@@ -4,7 +4,7 @@ import { Nav } from "@/components/nav";
 import { PlotLine } from "@/components/plot-line";
 import { SmoothScroll } from "@/components/providers";
 
-/** Nav, footer, smooth scroll, the pen line and cookieless analytics around every site page (not the Studio). */
+/** Nav, footer, smooth scroll, the pen line and cookieless analytics around every site page. */
 export function SiteChrome({ children }: { children: React.ReactNode }) {
   return (
     <>

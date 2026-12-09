@@ -1,6 +1,5 @@
 import { Reveal } from "@/components/motion";
 import { PlotPoint } from "@/components/plot-point";
-import { LinkArrow } from "@/components/ui";
 import { chapters, faq, proof } from "@/content/site";
 
 /** Proof numbers. Plot route: crosses the top gap from the right gutter to the left (15.5). */
@@ -42,11 +41,6 @@ export function Story() {
                 <span className="text-hand text-[1.875rem] text-accent">{c.num}</span>
                 <h3 className="font-serif text-[clamp(2.25rem,3.4vw,2.625rem)] leading-none">{c.title}</h3>
                 <p className="text-lede max-w-2xl text-muted">{c.body}</p>
-                {c.id === "plot" && (
-                  <LinkArrow href="/gallery" className="mt-2">
-                    See the plot points
-                  </LinkArrow>
-                )}
               </Reveal>
             </li>
           ))}

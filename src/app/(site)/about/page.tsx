@@ -107,7 +107,7 @@ export default function About() {
             </div>
           </article>
           <Record eyebrow="BSc (Hons) Computer Science" lead="First" accent="Class.">
-            University of Wolverhampton, delivered by STC Higher Education, Malta. Awarded July 2026.
+            University of Wolverhampton, delivered by STC Higher Education, Malta. Awarded 17 June 2026.
           </Record>
           <Record eyebrow="Advanced Diploma, Software Engineering" accent="Distinction.">
             Aptech Computer Education, Nigeria. May 2020 to Feb 2023.
@@ -143,9 +143,6 @@ export default function About() {
               </div>
             ))}
           </dl>
-          <LinkArrow href="/gallery" className="mt-3 min-h-11">
-            See the plot points
-          </LinkArrow>
         </div>
         <div className="flex flex-col justify-between gap-8 rounded-[2rem] bg-cta p-9 text-cta-fg md:p-11">
           <p className="text-eyebrow opacity-80">What&apos;s next</p>
