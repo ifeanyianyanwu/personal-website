@@ -15,7 +15,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
   );
 }
 
-// Mounted beside the page (not around it) so toggling it never remounts content. Site pages only, not the Studio.
+// Mounted beside the page (not around it) so toggling it never remounts content. Site pages only.
 export function SmoothScroll() {
   const reduce = useReducedMotion();
   return reduce ? null : <ReactLenis root options={{ lerp: 0.1 }} />;

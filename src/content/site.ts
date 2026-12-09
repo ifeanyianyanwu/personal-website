@@ -28,7 +28,6 @@ export const links = {
 
 export const nav = [
   { label: "Work", href: "/work" },
-  { label: "Plot points", href: "/gallery" },
   { label: "Journal", href: "/journal" },
   { label: "About", href: "/about" },
 ] as const;
@@ -121,7 +120,7 @@ export const chapters = [
     id: "screwdrivers",
     num: "01",
     title: "Screwdrivers first.",
-    body: "I took gadgets apart, fixed extension cords and built toy fans from small motors. Pharmacy was the expected path and microbiology the fallback. A mentor pointed me to software, and I chose the thing I loved.",
+    body: "I fixed extension cords, voltage stabilizers and standing fans. Gadgets too far gone to fix, I opened up for their small motors, and built toy fans and toy cars from them. Pharmacy was the expected path and microbiology the fallback. A mentor pointed me to software, and I chose the thing I loved.",
   },
   {
     id: "shipping",
@@ -183,7 +182,7 @@ export const about = {
   short:
     "3+ years shipping production TypeScript. Frontend-strong, with NestJS, Node and Express on the back. First Class BSc, top 10 at CodeSprintMT 2026.",
   story: [
-    { year: "Early", kind: "Life", title: "Screwdrivers first.", body: "Growing up in Nigeria, I took gadgets apart, fixed extension cords and built toy fans from small motors." },
+    { year: "Early", kind: "Life", title: "Screwdrivers first.", body: "Growing up in Nigeria, I fixed extension cords, voltage stabilizers and standing fans. Gadgets too far gone to fix, I opened up for their small motors, and built toy fans and toy cars from them." },
     { year: "2019", kind: "Study", title: "Not pharmacy.", body: "Pharmacy was the expected path. When it didn't happen, I started microbiology instead." },
     { year: "2020", kind: "Study", title: "A mentor, then Aptech.", body: "Covid closed everything. A senior engineer pointed me to software, and I chose the thing I loved. Advanced Diploma, Distinction." },
     { year: "2022", kind: "Work", title: "First production code.", body: "Meksoft: straight into a live React codebase, learning on the fly. The transcript system I helped build is still used by a university today.", href: "/work/meksoft" },
@@ -191,7 +190,7 @@ export const about = {
     { year: "2024", kind: "Work", title: "Cards, wallets, tests.", body: "MoneyPigeon: built a pre-launch crypto lending platform with virtual debit cards from scratch, helped shape its product and design, and took tests from 0% to 75%.", href: "/work/moneypigeon" },
     { year: "Along the way", kind: "Life", title: "Pace and people.", body: "I also waited tables. I was usually the one they called for the heavy lifting." },
     { year: "2025", kind: "Life", title: "Malta.", body: "Moved to finish my degree. Screen Guide went live, and I built the BabaPlug blog for a client.", href: "/work/screen-guide" },
-    { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated with First Class Honours, placed top 10 solo at CodeSprintMT, joined the chess club, and started part-time at LetsDap.", href: "/work/codesprintmt" },
+    { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated on 13 November 2026 with First Class Honours, placed top 10 solo at CodeSprintMT, joined the chess club, and started part-time at LetsDap.", href: "/work/codesprintmt" },
   ],
   roles: [
     {
