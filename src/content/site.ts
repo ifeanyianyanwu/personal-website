@@ -9,10 +9,12 @@ export const profile = {
   initials: "IA",
   role: "Full-Stack Engineer",
   location: "Malta",
-  headline: { lead: "I build things that work, then I make them", accent: "good." },
+  headline: { lead: "I ship TypeScript products", accent: "end to end." },
+  /** Under the hero headline: what the work covers and where it happens now. */
+  lede: "From the interface to the API behind it, in production since 2022. Now building the events platform at LetsDap.",
   glance: ["Full-stack engineer", "3+ years", "Next.js · NestJS · TypeScript", "Malta, open to remote"],
   intro:
-    "Full-stack engineer in Malta. 3+ years shipping Next.js, NestJS and TypeScript. Also: cooking, chess, and a sketchbook I'm reopening.",
+    "Full-stack engineer shipping TypeScript products end to end, from the interface to the API behind it. Now building the events platform at LetsDap, from Malta.",
   note: "that's me, probably thinking about the next dish I want to cook",
   signature: "For the plot.",
   email: "anyanwuifeanyi001@gmail.com",
@@ -165,6 +167,36 @@ export const contact = {
   eyebrow: "Work with me",
   headline: { lead: "Building something ambitious?", accent: "Let's talk." },
   body: "Open to engineering roles and collaborations. Or just say hi, for the plot.",
+};
+
+/**
+ * /brief, the quick read: the whole site on one page, for a 30-second skim.
+ * Project titles and results come from the work MDX; role titles and dates from `about.roles`.
+ * Update `now.updated` whenever the Now lines change.
+ */
+export const brief = {
+  greeting: "Hi, I'm Ifeanyi.",
+  intro:
+    "I'm a full-stack engineer. I ship TypeScript products end to end, from the interface to the API behind it. Right now I'm building the events platform at LetsDap.",
+  proof:
+    "Before that, I moved a live marketplace to Next.js and took page loads from 9 to 15 seconds down to about 1.5. I built a crypto lending product from scratch and took its tests from 0% to 75%. I also placed top 10, solo, at CodeSprintMT 2026.",
+  available: "Open to engineering roles and collaborations.",
+  now: { role: "Full-Stack Engineer at LetsDap, part-time.", where: "Malta, open to remote.", updated: "Dec 2026" },
+  work: [
+    { slug: "deimr", when: "2023", line: "Moved a live marketplace from React to Next.js, as its only storefront engineer." },
+    { slug: "moneypigeon", when: "2024 to 2025", line: "Pre-launch crypto lending with virtual debit cards, in a team of 7." },
+    { slug: "connecthub", when: "2026", line: "A social PWA that matches people by hobbies with Gemini embeddings." },
+    { slug: "codesprintmt", when: "2026", line: "Contactless charity donations on the Mastercard Donate API, solo, in one day." },
+  ],
+  /** One line per role, keyed by `about.roles[].org`. */
+  roles: {
+    LetsDap: "Shipped the backend for offline check-in on the events platform. NestJS, TypeScript, Docker.",
+    MoneyPigeon: "Built the product from scratch and shaped its product and design with the CEO and designer.",
+    DEIMR: "Sole engineer on the storefront and buyer dashboard. Interviewed, onboarded and mentored 2 interns.",
+    Meksoft: "A transcript system still in use at a university today.",
+  } as Record<string, string>,
+  offClock:
+    "I cook, from Nigerian classics to recipes of my own. I play at the chess club, I'm learning tennis, and I'm reopening my sketchbook. When there's no real downside, I say yes before I overthink it.",
 };
 
 /** Journal drafts in progress ("On the stove"). Listed on /journal, not linked. Remove one when its post ships. */
