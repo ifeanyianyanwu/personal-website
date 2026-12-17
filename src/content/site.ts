@@ -281,12 +281,13 @@ export const about = {
     { title: "Advanced Diploma in Software Engineering, Distinction", where: "Aptech, Nigeria · 2020 to 2023" },
   ],
   kit: [
-    { label: "Languages", items: ["TypeScript", "JavaScript", "HTML", "CSS", "Python"] },
+    { label: "Languages", items: ["TypeScript", "JavaScript", "SQL", "Python", "HTML", "CSS"] },
     { label: "Frontend", items: ["React", "Next.js", "Redux", "Tailwind", "Lighthouse"] },
-    { label: "Backend & data", items: ["Node.js", "NestJS", "Express", "REST", "MongoDB", "Supabase", "Sanity"] },
+    { label: "Backend & data", items: ["Node.js", "NestJS", "Express", "REST", "PostgreSQL", "Supabase", "MongoDB", "Sanity"] },
+    { label: "AI features", items: ["RAG", "Embeddings", "pgvector", "Vercel AI SDK", "Gemini API"] },
     { label: "Testing & delivery", items: ["Jest", "React Testing Library", "GitHub Actions", "Vercel", "Docker"] },
-    { label: "Integrations", items: ["Gemini API", "Mastercard API", "OAuth 1.0a", "Credo", "wagmi", "viem", "WalletConnect", "Google Analytics API"] },
-    { label: "Learning now", items: ["AI agents", "RAG", "AI features in production", "Docker, deeper"], learning: true },
+    { label: "Payments & integrations", items: ["Stripe", "Mastercard API", "OAuth 1.0a", "Credo", "wagmi", "viem", "WalletConnect", "Google Analytics API"] },
+    { label: "Learning now", items: ["AI agents", "Agent harnesses", "Running models locally", "Docker, deeper"], learning: true },
     {
       label: "AI in the workflow",
       items: ["Claude Code", "GitHub Copilot", "ChatGPT"],
