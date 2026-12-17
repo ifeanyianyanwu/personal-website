@@ -52,12 +52,12 @@ export function Nav() {
           </nav>
           <ViewSwitch current="full" />
           <ThemeToggle />
-          <Link
+          <a
             href="#contact"
             className="inline-flex h-11 items-center rounded-full bg-cta px-5 text-sm font-medium text-cta-fg transition hover:opacity-90"
           >
             Work with me
-          </Link>
+          </a>
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
@@ -88,13 +88,14 @@ export function Nav() {
                 </li>
               ))}
             </ul>
-            <Link
+            <a
               href="#contact"
-              onClick={() => setOpen(false)}
+              // Close after the browser has followed the link: unmounting it mid-click cancels the jump.
+              onClick={() => setTimeout(() => setOpen(false))}
               className="mt-6 inline-flex h-12 items-center rounded-full bg-cta px-6 font-medium text-cta-fg"
             >
               Work with me
-            </Link>
+            </a>
           </nav>
         </div>
       )}
