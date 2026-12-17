@@ -5,6 +5,9 @@ type ButtonVariant = "primary" | "secondary" | "sky";
 /** Static files (like the CV PDF) aren't routes, so they get a plain anchor instead of `Link`. */
 const isFile = (href: string) => /\.\w+$/.test(href) && href.startsWith("/");
 
+/** In-page links also get a plain anchor: `Link` doesn't scroll when the URL already has that hash. */
+const isHash = (href: string) => href.startsWith("#");
+
 const buttonStyles: Record<ButtonVariant, string> = {
   primary: "bg-cta text-cta-fg hover:opacity-90",
   secondary: "border border-line-strong text-fg hover:border-fg/50",
@@ -23,7 +26,7 @@ export function ButtonLink({
   className?: string;
 }) {
   const cls = `inline-flex h-12 items-center gap-2 rounded-full px-6 text-[0.95rem] font-medium transition ${buttonStyles[variant]} ${className}`;
-  if (isFile(href))
+  if (isFile(href) || isHash(href))
     return (
       <a href={href} className={cls}>
         {children}
@@ -48,7 +51,7 @@ export function LinkArrow({
 }) {
   const external = href.startsWith("http") || href.startsWith("mailto:");
   const file = isFile(href);
-  const Tag = file ? "a" : Link;
+  const Tag = file || isHash(href) ? "a" : Link;
   return (
     <Tag
       href={href}
