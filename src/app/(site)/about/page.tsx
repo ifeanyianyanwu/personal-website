@@ -99,7 +99,7 @@ export default function About() {
             <div>
               <p className="font-serif text-[clamp(4.5rem,8vw,6.5rem)] leading-[0.85]">Top 10</p>
               <p className="mt-3 leading-normal">
-                Open Category. Solo, one day: a contactless charity donation platform on the Mastercard sandbox.
+                Open Category. Solo, one day: a contactless charity donation platform with a signed Mastercard API client and simulated payments.
               </p>
               <LinkArrow href="/work/codesprintmt" className="mt-3 min-h-11 text-current">
                 Read the case study

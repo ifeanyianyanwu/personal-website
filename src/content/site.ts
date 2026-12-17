@@ -112,7 +112,7 @@ export const recipes: Recipe[] = [
     headline: "One day. One API. Top 10.",
     serves: "Charity donors, contactless",
     prep: "One day, solo",
-    ingredients: "Mastercard sandbox, OAuth 1.0a, RSA-SHA256, .p12 keystores",
+    ingredients: "Signed Mastercard API client with a mock mode, OAuth 1.0a, RSA-SHA256, .p12 keystores",
     result: { value: "Top 10", note: "Open Category" },
   },
 ];
@@ -186,7 +186,7 @@ export const brief = {
     { slug: "deimr", when: "2023", line: "Moved a live marketplace from React to Next.js, as its only storefront engineer." },
     { slug: "moneypigeon", when: "2024 to 2025", line: "Pre-launch crypto lending with virtual debit cards, in a team of 7." },
     { slug: "connecthub", when: "2026", line: "A social PWA that matches people by hobbies with Gemini embeddings." },
-    { slug: "codesprintmt", when: "2026", line: "Contactless charity donations on the Mastercard Donate API, solo, in one day." },
+    { slug: "codesprintmt", when: "2026", line: "Contactless charity donations with a signed Mastercard API client and simulated payments, solo, in one day." },
   ],
   /** One line per role, keyed by `about.roles[].org`. */
   roles: {
