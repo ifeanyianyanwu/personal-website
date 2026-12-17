@@ -93,7 +93,7 @@ Every functional requirement had its own test case, run on a preview deployment 
 
 Months after I handed it in, I reviewed the code again and found holes the tests never looked for. The notification actions trusted the IDs the browser sent, so anyone could fake who a notification came from. The email confirmation route would redirect to another site. And an unused accept action let any user accept any connection request.
 
-The lesson: row-level security protected the tables, but server actions are public endpoints too. They have to work out who's calling from the session, never from their arguments. Each action now takes only the ID of the like, comment or connection, checks it belongs to the signed-in user, and works out the recipient on the server. While I was there I brought the README back in line with the code, a habit I wrote about in [Docs must match the code](/journal/docs-must-match-the-code).
+The lesson: row-level security protected the tables, but server actions are public endpoints too. They have to work out who's calling from the session, never from their arguments. Each action now takes only the ID of the like, comment or connection, checks it belongs to the signed-in user, and works out the recipient on the server. While I was there I brought the README back in line with the code.
 
 </Chapter>
 
