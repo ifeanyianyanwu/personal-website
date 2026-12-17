@@ -15,15 +15,21 @@ export const proseComponents: MDXComponents = {
       {...props}
     />
   ),
-  // In-page links (citations) are plain anchors: `Link` doesn't scroll when the URL already has that hash.
-  a: ({ href = "", ...props }) => {
+  // In-page links (the [1] markers) are plain anchors: `Link` doesn't scroll when the URL already has that hash.
+  // Links to other sites (the sources) open in a new tab, so readers keep their place.
+  a: ({ href = "", children, ...props }) => {
     const Tag = href.startsWith("#") ? "a" : Link;
+    const external = /^https?:/.test(href);
     return (
       <Tag
         href={href}
         className="text-accent underline decoration-current/30 underline-offset-4 hover:decoration-current"
+        {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
         {...props}
-      />
+      >
+        {children}
+        {external && <span className="sr-only"> (opens in a new tab)</span>}
+      </Tag>
     );
   },
   strong: (props) => <strong className="font-semibold" {...props} />,
