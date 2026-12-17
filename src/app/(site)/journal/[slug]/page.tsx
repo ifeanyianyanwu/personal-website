@@ -3,11 +3,13 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { proseComponents } from "@/components/journal/prose";
+import { Share } from "@/components/journal/share";
 import { Toc } from "@/components/journal/toc";
 import { PlotPoint } from "@/components/plot-point";
 import { SplitText } from "@/components/motion";
 import { stove } from "@/content/site";
 import { formatDate, getJournal, getPost, plainTitle } from "@/lib/journal";
+import { siteUrl } from "@/lib/site-url";
 
 export async function generateStaticParams() {
   return (await getJournal()).map(({ slug }) => ({ slug }));
@@ -91,7 +93,8 @@ async function Post({ params }: { params: Promise<{ slug: string }> }) {
         </div>
         <div className="relative">
           <Body components={proseComponents} />
-          <div className="mt-12 flex flex-wrap items-center gap-2 border-t border-line-strong pt-6">
+          <Share url={`${siteUrl}/journal/${slug}`} title={plainTitle(post)} story={`/journal/${slug}/story.png`} />
+          <div className="flex flex-wrap items-center gap-2 border-t border-line-strong pt-6">
             <span className="mr-2 text-sm text-muted">Filed under</span>
             {post.tags.map((t) => (
               <Link
