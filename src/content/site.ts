@@ -57,6 +57,37 @@ export const proof = [
   { value: "3+ yrs", label: "shipping TypeScript in production" },
 ] as const;
 
+/** How I work with AI: the rule, then three real checks, each backed by its case study. */
+export const checks = {
+  eyebrow: "How I work with AI",
+  headline: { lead: "Quick to build.", accent: "Slow to trust." },
+  lede: "I build with AI tools every day. The faster code gets written, the more the checking matters, so I work the same way every time:",
+  steps: [
+    { title: "Plan first.", body: "I plan each change with the AI tool before any code gets written." },
+    { title: "Small steps.", body: "One change at a time, each in its own small commit." },
+    { title: "Read it all.", body: "I read every change before I keep it, and look hardest at payment and security code." },
+    { title: "Fix it for good.", body: "When I catch a mistake, I turn the fix into a rule or a test so it can't come back." },
+  ],
+  proofIntro: "Three times the checking paid off:",
+  items: [
+    {
+      slug: "codesprintmt",
+      title: "Know every line.",
+      body: "I built a hackathon project in a day with AI tools and checked each change before keeping it. Days later, the judges asked me to explain my code, and I could.",
+    },
+    {
+      slug: "connecthub",
+      title: "Passing isn't proof.",
+      body: "All 24 test cases passed. Months later I reviewed the code again, found security holes the tests never looked for, and fixed them.",
+    },
+    {
+      slug: "fraud-detection",
+      title: "Check the claims too.",
+      body: "I reread our machine learning report against its own code. Three claims didn't hold, so I published the corrections.",
+    },
+  ],
+} as const;
+
 export type Recipe = {
   slug: string;
   name: string;
@@ -143,10 +174,6 @@ export const faq = [
   {
     q: "What is your stack?",
     a: "TypeScript end to end: Next.js and React on the front, NestJS and Node on the back, Postgres (Supabase) or MongoDB for data, and model APIs like Gemini for AI features.",
-  },
-  {
-    q: "How do you use AI tools?",
-    a: "Every day, with guardrails. At LetsDap I build with Claude Code under rules our team set for the agents, and at CodeSprintMT, where the organisers encouraged AI, I paired with Copilot. They help me build, test, refactor, review and prototype. I still read what every change does and write the tests that prove it.",
   },
   {
     q: "Do you design too?",

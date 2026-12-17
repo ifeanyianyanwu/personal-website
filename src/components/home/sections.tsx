@@ -1,8 +1,9 @@
 import { Reveal } from "@/components/motion";
 import { PlotPoint } from "@/components/plot-point";
-import { chapters, faq, proof } from "@/content/site";
+import { LinkArrow } from "@/components/ui";
+import { chapters, checks, faq, proof } from "@/content/site";
 
-/** Proof numbers. Plot route: crosses the top gap from the right gutter to the left (15.5). */
+/** Proof numbers. Plot route: crosses the top gap from the right gutter to the left (15.5), then settles in it (15.6). */
 export function Proof() {
   return (
     <section aria-label="Proof" className="container-page relative pt-28 md:pt-36">
@@ -18,6 +19,45 @@ export function Proof() {
           </Reveal>
         ))}
       </dl>
+      <PlotPoint n={15.6} className="plot-l top-44" />
+    </section>
+  );
+}
+
+/** How I work with AI: the rule and three checks, each linked to its case study. Plot route: left gutter (15.7, 15.8). */
+export function Checks() {
+  return (
+    <section aria-labelledby="checks-title" className="container-page relative pt-28 md:pt-36">
+      <PlotPoint n={15.7} className="plot-l top-28 md:top-36" />
+      <p className="text-eyebrow text-muted">{checks.eyebrow}</p>
+      <h2 id="checks-title" className="text-headline mt-4">
+        {checks.headline.lead} <em className="inline-block text-accent">{checks.headline.accent}</em>
+      </h2>
+      <p className="text-lede mt-5 max-w-[52ch] text-muted">{checks.lede}</p>
+      <ol className="mt-10 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
+        {checks.steps.map((s, i) => (
+          <li key={s.title} className="border-t border-line pt-4">
+            <p className="text-eyebrow text-muted">0{i + 1}</p>
+            <h3 className="mt-2 font-serif text-[1.625rem] leading-tight">{s.title}</h3>
+            <p className="mt-2 text-muted">{s.body}</p>
+          </li>
+        ))}
+      </ol>
+      <p className="mt-14 text-eyebrow text-muted">{checks.proofIntro}</p>
+      <ul className="mt-6 grid gap-5 md:grid-cols-3">
+        {checks.items.map((c, i) => (
+          <li key={c.slug}>
+            <Reveal delay={i * 0.06} className="flex h-full flex-col gap-4 rounded-[2rem] bg-sand p-7 md:p-8">
+              <h3 className="font-serif text-[clamp(2rem,3vw,2.375rem)] leading-none">{c.title}</h3>
+              <p className="text-muted">{c.body}</p>
+              <LinkArrow href={`/work/${c.slug}`} className="mt-auto min-h-11">
+                Read the case study
+              </LinkArrow>
+            </Reveal>
+          </li>
+        ))}
+      </ul>
+      <PlotPoint n={15.8} className="plot-l bottom-0" />
     </section>
   );
 }
