@@ -96,14 +96,14 @@ export const recipes: Recipe[] = [
     chart: { label: "Load time", from: "9 to 15s", to: "~1.5s", trend: "down" },
   },
   {
-    slug: "connecthub",
-    name: "ConnectHub",
-    eyebrow: "ConnectHub · AI matching · 2026",
-    headline: "Friends found by what you love.",
-    serves: "People looking for others who share a hobby",
-    prep: "Jan to May 2026",
-    ingredients: "Next.js, Supabase, Gemini embeddings, Jaccard similarity",
-    result: { value: "60/40", note: "hybrid matching" },
+    slug: "health-recipes-app",
+    name: "Wellness recipe app",
+    eyebrow: "Wellness app · AI chat · 2026",
+    headline: "Answers that stay on topic.",
+    serves: "A health-tech client, under NDA",
+    prep: "Mar to Jun 2026 · sole engineer on v1",
+    ingredients: "Next.js, Supabase + pgvector, Vercel AI SDK, Stripe",
+    result: { value: "~10 weeks", note: "from empty repo to working v1" },
   },
   {
     slug: "codesprintmt",
@@ -179,11 +179,12 @@ export const brief = {
   intro:
     "I'm a full-stack engineer. I ship TypeScript products end to end, from the interface to the API behind it. Right now I'm building the events platform at LetsDap.",
   proof:
-    "Before that, I moved a live marketplace to Next.js and took page loads from 9 to 15 seconds down to about 1.5. I built the frontend of a crypto lending platform from scratch and took its tests from 0% to 75%. I also placed top 10, solo, at CodeSprintMT 2026.",
+    "Before that, I moved a live marketplace to Next.js and took page loads from 9 to 15 seconds down to about 1.5. I built the frontend of a crypto lending platform from scratch and took its tests from 0% to 75%. In 2026 I built AI chat and Stripe payments for a client's wellness app, and placed top 10, solo, at CodeSprintMT.",
   available: "Open to engineering roles and collaborations.",
   now: { role: "Full-Stack Engineer at LetsDap, part-time.", where: "Malta, open to remote.", updated: "Dec 2026" },
   work: [
     { slug: "deimr", when: "2023", line: "Moved a live marketplace from React to Next.js, as its only storefront engineer." },
+    { slug: "health-recipes-app", when: "2026", line: "AI chat that answers from each recipe and cites its sources, plus Stripe payments. Client work, under NDA." },
     { slug: "moneypigeon", when: "2024 to 2025", line: "Pre-launch crypto lending with virtual debit cards, in a team of 7." },
     { slug: "connecthub", when: "2026", line: "A social PWA that matches people by hobbies with Gemini embeddings." },
     { slug: "codesprintmt", when: "2026", line: "Contactless charity donations with a signed Mastercard API client and simulated payments, solo, in one day." },
@@ -191,6 +192,7 @@ export const brief = {
   /** One line per role, keyed by `about.roles[].org`. */
   roles: {
     LetsDap: "Shipped the backend for offline check-in on the events platform. NestJS, TypeScript, Docker.",
+    "Freelance client, under NDA": "Sole engineer on v1 of a mobile wellness app: AI chat with cited sources, Stripe payments, and handover to two developers.",
     MoneyPigeon: "Built the frontend from scratch, from wallet sign-in to signed lending transactions on test networks. Helped shape the product with the CEO and designer.",
     DEIMR: "Sole engineer on the storefront and buyer dashboard. Interviewed, onboarded and mentored 2 interns.",
     Meksoft: "A transcript system still in use at a university today.",
@@ -236,6 +238,18 @@ export const about = {
         "Build, test, refactor and review with Claude Code under team rules and guardrails for the agents, with my own review and tests on every change.",
       ],
       stack: "NestJS · TypeScript · Docker · Claude Code · Jira",
+    },
+    {
+      when: "Mar 2026 to Jun 2026",
+      title: "Full-Stack Engineer",
+      org: "Freelance client, under NDA",
+      meta: "Contract · mobile wellness app",
+      points: [
+        "Sole engineer on v1, from an incomplete brief to handover to two developers.",
+        "Built AI chat that answers from each recipe's content and cites its sources.",
+        "Built Stripe checkout and webhooks, then redesigned access so payments are tied to user accounts.",
+      ],
+      stack: "Next.js · TypeScript · Supabase · pgvector · Vercel AI SDK · Stripe",
     },
     {
       when: "Mar 2024 to Oct 2025",
