@@ -179,7 +179,7 @@ export const brief = {
   intro:
     "I'm a full-stack engineer. I ship TypeScript products end to end, from the interface to the API behind it. Right now I'm building the events platform at LetsDap.",
   proof:
-    "Before that, I moved a live marketplace to Next.js and took page loads from 9 to 15 seconds down to about 1.5. I built a crypto lending product from scratch and took its tests from 0% to 75%. I also placed top 10, solo, at CodeSprintMT 2026.",
+    "Before that, I moved a live marketplace to Next.js and took page loads from 9 to 15 seconds down to about 1.5. I built the frontend of a crypto lending platform from scratch and took its tests from 0% to 75%. I also placed top 10, solo, at CodeSprintMT 2026.",
   available: "Open to engineering roles and collaborations.",
   now: { role: "Full-Stack Engineer at LetsDap, part-time.", where: "Malta, open to remote.", updated: "Dec 2026" },
   work: [
@@ -191,7 +191,7 @@ export const brief = {
   /** One line per role, keyed by `about.roles[].org`. */
   roles: {
     LetsDap: "Shipped the backend for offline check-in on the events platform. NestJS, TypeScript, Docker.",
-    MoneyPigeon: "Built the product from scratch and shaped its product and design with the CEO and designer.",
+    MoneyPigeon: "Built the frontend from scratch, from wallet sign-in to signed lending transactions on test networks. Helped shape the product with the CEO and designer.",
     DEIMR: "Sole engineer on the storefront and buyer dashboard. Interviewed, onboarded and mentored 2 interns.",
     Meksoft: "A transcript system still in use at a university today.",
   } as Record<string, string>,
@@ -218,7 +218,7 @@ export const about = {
     { year: "2020", kind: "Study", title: "A mentor, then Aptech.", body: "Covid closed everything. A senior engineer pointed me to software, and I chose the thing I loved. Advanced Diploma, Distinction." },
     { year: "2022", kind: "Work", title: "First production code.", body: "Meksoft: straight into a live React codebase, learning on the fly. The transcript system I helped build is still used by a university today.", href: "/work/meksoft" },
     { year: "2023", kind: "Work", title: "Fast is a feature.", body: "DEIMR: moved a live marketplace from React to Next.js and took page loads from 9 to 15s down to about 1.5s. Mentored two interns.", href: "/work/deimr" },
-    { year: "2024", kind: "Work", title: "Cards, wallets, tests.", body: "MoneyPigeon: built a pre-launch crypto lending platform with virtual debit cards from scratch, helped shape its product and design, and took tests from 0% to 75%.", href: "/work/moneypigeon" },
+    { year: "2024", kind: "Work", title: "Cards, wallets, tests.", body: "MoneyPigeon: built the frontend of a pre-launch crypto lending platform with virtual debit cards from scratch, helped shape its product and design, and took tests from 0% to 75%.", href: "/work/moneypigeon" },
     { year: "Along the way", kind: "Life", title: "Pace and people.", body: "I also waited tables. I was usually the one they called for the heavy lifting." },
     { year: "2025", kind: "Life", title: "Malta.", body: "Moved to finish my degree. Screen Guide went live, and I built the BabaPlug blog for a client.", href: "/work/screen-guide" },
     { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated on 13 November 2026 with First Class Honours, placed top 10 solo at CodeSprintMT, and started part-time at LetsDap.", href: "/work/codesprintmt" },
@@ -242,8 +242,8 @@ export const about = {
       title: "Software Engineer",
       org: "MoneyPigeon",
       meta: "Remote · contract · pre-launch crypto lending, team of 7",
-      points: ["Built the product from scratch in Next.js: wallet sign-in, lending and borrowing flows.", "Integrated APIs for authentication and virtual debit card issuance.", "Shaped product and design direction with the CEO and designer.", "Wrote the test suite from scratch: 0% to 75% coverage, with CI on every pull request."],
-      stack: "Next.js · TypeScript · Jest · React Testing Library · GitHub Actions",
+      points: ["Built the frontend from scratch in Next.js, with wallet sign-in through MetaMask and WalletConnect.", "Connected it to the company's smart contracts on test networks with wagmi and viem: token approvals, deposits, borrowing and repayments.", "Integrated APIs for authentication and virtual debit card issuance.", "Helped shape product and design direction with the CEO and designer.", "Wrote the test suite from scratch: 0% to 75% coverage, with CI on every pull request."],
+      stack: "Next.js · TypeScript · wagmi · viem · Jest · React Testing Library · GitHub Actions",
     },
     {
       when: "Feb 2023 to Jan 2024",
@@ -271,7 +271,7 @@ export const about = {
     { label: "Frontend", items: ["React", "Next.js", "Redux", "Tailwind", "Lighthouse"] },
     { label: "Backend & data", items: ["Node.js", "NestJS", "Express", "REST", "MongoDB", "Supabase", "Sanity"] },
     { label: "Testing & delivery", items: ["Jest", "React Testing Library", "GitHub Actions", "Vercel", "Docker"] },
-    { label: "Integrations", items: ["Gemini API", "Mastercard API", "OAuth 1.0a", "Credo", "Web3 wallets", "Google Analytics API"] },
+    { label: "Integrations", items: ["Gemini API", "Mastercard API", "OAuth 1.0a", "Credo", "wagmi", "viem", "WalletConnect", "Google Analytics API"] },
     { label: "Learning now", items: ["AI agents", "RAG", "AI features in production", "Docker, deeper"], learning: true },
     {
       label: "AI in the workflow",

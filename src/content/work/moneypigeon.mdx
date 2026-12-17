@@ -1,22 +1,22 @@
 export const meta = {
   title: "MoneyPigeon",
   year: 2024,
-  summary: "A pre-launch crypto lending platform with virtual debit cards, built from scratch and shaped as a small team.",
+  summary: "A pre-launch crypto lending platform with virtual debit cards. I built the frontend from scratch, including the on-chain lending flows, and helped shape the product.",
   tags: ["Fintech", "Next.js", "Web3", "Jest"],
   kinds: ["Production"],
   status: "case-study",
-  result: "Built from scratch, 0% to 75% test coverage",
+  result: "Frontend from scratch, 0% to 75% test coverage",
   when: "Mar 2024 to Oct 2025",
   headline: { lead: "Crypto, on a", accent: "card." },
-  lede: "A pre-launch platform for lending and borrowing against crypto, with virtual debit cards to spend it. I built the product from scratch, helped shape what it became, and wrote the tests that kept it honest.",
-  teaser: "A crypto card platform built from scratch, with product and design shaped as a small team.",
+  lede: "A pre-launch platform for lending and borrowing against crypto, with virtual debit cards to spend it. I built the frontend from scratch, helped shape what the product became, and wrote the tests that kept it honest.",
+  teaser: "The frontend of a crypto card platform, built from scratch, with product and design shaped as a small team.",
 };
 
 <Recipe
   serves="Crypto holders who want to lend, borrow and spend with a virtual card"
   prep="Mar 2024 to Oct 2025 · contract, team of 7"
-  role="Built it from scratch: frontend, integrations, tests and CI. Shaped product and design direction with the CEO and designer"
-  ingredients="Next.js, TypeScript, REST APIs, wallet sign-in (Web3), Jest, React Testing Library, GitHub Actions"
+  role="Frontend from scratch: interface, smart contract and API integrations, tests and CI. Helped shape product and design direction with the CEO and designer"
+  ingredients="Next.js, TypeScript, REST APIs, wagmi, viem, MetaMask, WalletConnect, Jest, React Testing Library, GitHub Actions"
 >
   <BigResult value="0 → 75%" note="test coverage, written from scratch" />
 </Recipe>
@@ -25,7 +25,7 @@ export const meta = {
 
 MoneyPigeon was a pre-launch platform for lending and borrowing against crypto, with a virtual debit card so you could actually spend it.
 
-Pre-launch meant there was nothing to inherit. I built it from scratch in Next.js and TypeScript, along with the integrations that connected it to everything behind it.
+Pre-launch meant there was nothing to inherit. I built the frontend from scratch in Next.js and TypeScript, along with the integrations that connected it to everything behind it.
 
 </Chapter>
 
@@ -42,11 +42,26 @@ I worked hand in hand with the designer, brought my own ideas for where the desi
     <Step title="Wallet sign-in">Users sign in with their crypto wallet instead of a password, so the session has to follow the wallet.</Step>
     <Step title="Authentication APIs">REST APIs for user authentication, integrated alongside the wallet flow.</Step>
     <Step title="Virtual debit cards">Integrating card issuance, so a user can get a card and see where it stands.</Step>
-    <Step title="Lending and borrowing">Transaction flows where every screen deals with someone's money, so every state has to be clear.</Step>
+    <Step title="Lending and borrowing">Transaction flows where every screen is about someone's money, so every state has to be clear.</Step>
   </Steps>
 </Chapter>
 
-<Chapter n="04" title="Tests from zero.">
+<Chapter n="04" title={<>Signing, and what <em>comes after.</em></>}>
+
+The lending itself ran on the company's own smart contracts, written by other engineers. I built the frontend that talked to them, with wagmi and viem, and MetaMask and WalletConnect for the wallets.
+
+  <Steps>
+    <Step title="Read the chain">Balances and loan positions come from the chain, so people can see where they stand before they act.</Step>
+    <Step title="Ask for a signature">Approving a token, depositing, borrowing and repaying are all transactions the user signs in their own wallet.</Step>
+    <Step title="Follow it through">A signed transaction isn't a finished one. The interface tracks it while it's pending and shows when it fails.</Step>
+    <Step title="Mind the network">A wallet can be connected to the wrong network, so the interface handles that case too.</Step>
+  </Steps>
+
+MoneyPigeon was pre-launch, so all of this ran on test networks, not with real funds.
+
+</Chapter>
+
+<Chapter n="05" title="Tests from zero.">
 
 I wrote the test suite from scratch with Jest and React Testing Library and took coverage from 0% to 75%.
 
@@ -54,8 +69,8 @@ Then I set up GitHub Actions to run tests and linting on every pull request, so 
 
 </Chapter>
 
-<Chapter n="05" title="What I'd point to.">
+<Chapter n="06" title="What I'd point to.">
 
-Most of this doesn't come with a headline number: building from nothing, the card integrations, the ideas that made it into the product. It's still the part I'd point to first. On a money product, the integrations are the product, and on a small team, so are your ideas.
+Most of this doesn't come with a headline number: building a frontend from nothing, the contract and card integrations, the ideas that made it into the product. It's still the part I'd point to first. On a money product, the integrations are the product, and on a small team, so are your ideas.
 
 </Chapter>
