@@ -203,7 +203,6 @@ export const brief = {
 export const stove = [
   { title: "The curse of taste and competence", tag: "Craft" },
   { title: "The importance of competence as a leader", tag: "Leadership" },
-  { title: "Action precedes clarity", tag: "Mindset" },
 ] as const;
 
 /** /about. Roles, titles and dates come from the CV; story from the profile. */
