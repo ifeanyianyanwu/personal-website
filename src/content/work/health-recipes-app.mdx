@@ -9,17 +9,17 @@ export const meta = {
   result: "Solo v1 in ten weeks",
   when: "Mar to Jun 2026",
   headline: { lead: "Wellness answers that", accent: "stay on topic." },
-  lede: "A health-tech client wanted a mobile wellness app but had only a rough idea and a partial design. I shaped the features with them and built the first version on my own: AI chat scoped to each recipe, a Stripe paywall tied to real accounts, and an installable PWA. Then I handed it to the team that carried it forward.",
+  lede: "A health-tech client wanted a mobile wellness app but had only a rough idea and a partial design. I shaped the features with them and built the first version on my own: AI chat scoped to each recipe, a Stripe paywall tied to real accounts, and an installable PWA. Then I handed it over to two developers.",
   teaser: "How I rebuilt a paywall three times until payment and identity lined up.",
   tldr: {
     problem: "A health-tech client wanted a mobile wellness app but had only a rough idea and a partial design, so the product still had to be shaped.",
     decision: "Shape the features with the client and build the whole v1 myself: an installable PWA, AI chat grounded in each recipe, and a paywall that confirms who you are before you pay.",
-    result: "A working v1 in about ten weeks as the only engineer, handed to a two-person team. Months later, five core pieces were still running.",
+    result: "A working v1 in about ten weeks as the only engineer, handed over to a two-person team.",
   },
 };
 
 <Recipe
-  serves="A health-tech client with a clinical background, building a mobile app of healthy recipes and wellness guides for everyday users. Client work under NDA: the client, product name and screens are left out"
+  serves="A health-tech client building a mobile app of healthy recipes and wellness guides for everyday users. Client work under NDA: the client, product name and screens are left out"
   prep="Mar to Jun 2026 · about 10 weeks solo, then handover to a two-person team"
   role="Sole engineer and product consultant for v1. I owned the architecture and most feature decisions, built the app end to end, and onboarded the developers who took over"
   ingredients="Next.js 16, React 19, TypeScript, Tailwind, Radix, Supabase (Auth, Postgres, pgvector), Vercel AI SDK with Gemini embeddings and Claude, Stripe embedded checkout and webhooks, Serwist, Cloudinary, Vercel"
@@ -76,11 +76,9 @@ Then I stepped back. Every patch existed because payment came before identity. S
   />
 </Chapter>
 
-<Chapter n="05" title={<>Risk tools built to <em>a clinical spec.</em></>}>
+<Chapter n="05" title={<>Risk tools built on <em>published models.</em></>}>
 
-The client asked for two screening tools based on published models. I built a breast cancer risk checker on the Gail model and a prostate cancer risk checker on the PCPT Risk Calculator 2.0.
-
-The Gail model needs separate risk tables and baseline rates for different populations. The PCPT calculator gives low-grade and high-grade risk separately from published coefficients, and I kept the citation next to the coefficients in the code. The client, who had a clinical background, set the requirements. The team removed both tools from the product after I left.
+The client asked for two screening tools based on published risk models. Each model came with its own risk tables or coefficients, and where a model gave coefficients, I kept their citation next to them in the code.
 
 </Chapter>
 
@@ -88,7 +86,7 @@ The Gail model needs separate risk tables and baseline rates for different popul
 
 Other engagements pulled me away, so the last job was making sure someone else could carry it on. My final weeks were polish and cost work: optimised images through a CDN, a trending-recipes section, link previews for sharing, and a rewritten assistant prompt.
 
-Then I added a setup template for environment variables and walked two developers through the codebase. They were committing the same day and went on to build a much larger product on that base. Months later, the chat, the service worker, the mobile gate, the install prompt and the core of the Stripe webhook were all still running.
+Then I added a setup template for environment variables and walked two developers through the codebase. They were committing the same day.
 
 I'm open about how this was built. The starting UI came from a generator, and I used AI coding tools for about 70% of the code. My part was deciding what to build with the client, designing how the pieces fit, and debugging them when they didn't, as the paywall story shows.
 
@@ -112,7 +110,7 @@ The app hadn't launched when I handed it over, so there are no usage numbers her
 <Results>
   <Stat value="~10">weeks from an empty repo to a working v1, as the only engineer</Stat>
   <Stat value="39">pull requests merged before the team joined</Stat>
-  <Stat value="5">core pieces still running after the team's next three months of work</Stat>
+  <Stat value="2">developers onboarded and committing on the day I handed over</Stat>
 </Results>
 
 </Chapter>
