@@ -2,7 +2,7 @@
 
 # Project context
 
-Personal brand site for Ifeanyi Anyanwu (full-stack engineer, cook, chess learner, returning sketcher): story-led home, work, MDX journal. Goal: get hired or collaborate. Roadmap, story, voice and privacy rules live in `PLAN.md`; work one milestone per session and tick items off there.
+Personal brand site for Ifeanyi Anyanwu (full-stack engineer, cook, tennis learner, returning sketcher): story-led home, work, MDX journal. Goal: get hired or collaborate. Roadmap, story, voice and privacy rules live in `PLAN.md`; work one milestone per session and tick items off there.
 
 - Package manager: pnpm. Dev: `pnpm dev`. Check: `pnpm lint && pnpm build`.
 - `cacheComponents` is on: no uncached `new Date()`/`Math.random()` in prerendered code (see `src/components/year.tsx`).

@@ -37,7 +37,7 @@ export const nav = [
 export const marquee = [
   "Ships on time",
   "Experiments in the kitchen",
-  "Learning chess",
+  "Learning lawn tennis",
   "Reopening the sketchbook",
   "Says yes, for the plot",
 ] as const;
@@ -134,7 +134,7 @@ export const chapters = [
     id: "plot",
     num: "03",
     title: "For the plot.",
-    body: "I plan my weeks carefully and still say yes to the unexpected. In a busy week I saw CodeSprintMT on Instagram, felt underprepared, and signed up before I could overthink it. It landed on my day off, the morning after a waiting shift. I expected a rough build and finished a good one, and a few weeks later the email came: top 10, through to the finals. New dishes, the chess club, tennis and the sketchbook get the same yes.",
+    body: "I plan my weeks carefully and still say yes to the unexpected. In a busy week I saw CodeSprintMT on Instagram, felt underprepared, and signed up before I could overthink it. It landed on my day off, the morning after a waiting shift. I expected a rough build and finished a good one, and a few weeks later the email came: top 10, through to the finals. New dishes, tennis and the sketchbook get the same yes.",
   },
 ] as const;
 
@@ -196,7 +196,7 @@ export const brief = {
     Meksoft: "A transcript system still in use at a university today.",
   } as Record<string, string>,
   offClock:
-    "I cook, from Nigerian classics to recipes of my own. I play at the chess club, I'm learning tennis, and I'm reopening my sketchbook. When there's no real downside, I say yes before I overthink it.",
+    "I cook, from Nigerian classics to recipes of my own. I'm learning lawn tennis and reopening my sketchbook. I dabble in psychology and philosophy, and I think from first principles: the whys, then the hows. When there's no real downside, I say yes before I overthink it.",
 };
 
 /** Journal drafts in progress ("On the stove"). Listed on /journal, not linked. Remove one when its post ships. */
@@ -222,7 +222,7 @@ export const about = {
     { year: "2024", kind: "Work", title: "Cards, wallets, tests.", body: "MoneyPigeon: built a pre-launch crypto lending platform with virtual debit cards from scratch, helped shape its product and design, and took tests from 0% to 75%.", href: "/work/moneypigeon" },
     { year: "Along the way", kind: "Life", title: "Pace and people.", body: "I also waited tables. I was usually the one they called for the heavy lifting." },
     { year: "2025", kind: "Life", title: "Malta.", body: "Moved to finish my degree. Screen Guide went live, and I built the BabaPlug blog for a client.", href: "/work/screen-guide" },
-    { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated on 13 November 2026 with First Class Honours, placed top 10 solo at CodeSprintMT, joined the chess club, and started part-time at LetsDap.", href: "/work/codesprintmt" },
+    { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated on 13 November 2026 with First Class Honours, placed top 10 solo at CodeSprintMT, and started part-time at LetsDap.", href: "/work/codesprintmt" },
   ],
   roles: [
     {
@@ -282,8 +282,9 @@ export const about = {
   ],
   life: [
     { what: "Cooking: Nigerian classics, dishes from everywhere, my own recipes", note: "experimenting" },
-    { what: "Chess club", note: "learning" },
     { what: "Lawn tennis", note: "learning" },
+    { what: "Psychology, philosophy and mental models", note: "dabbling" },
+    { what: "First principles: breaking things down to the whys and the hows", note: "how I think" },
     { what: "The sketchbook", note: "reopening" },
     { what: "Music, all over the place", note: "always on" },
   ],
