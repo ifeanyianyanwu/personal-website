@@ -34,10 +34,10 @@ export const proseComponents: MDXComponents = {
   Caption,
 };
 
-/** A handwritten margin note. Sits in the right margin on wide screens, inline above. */
+/** A handwritten margin note. Sits in the right margin on wide screens (narrower at `xl`, where the margin is tight), inline below that. */
 function Note({ children }: { children: React.ReactNode }) {
   return (
-    <aside className="text-hand mb-4 -rotate-2 text-[1.625rem] text-accent xl:absolute xl:left-full xl:mb-0 xl:ml-14 xl:w-52">
+    <aside className="text-hand mb-4 -rotate-2 text-[1.625rem] text-accent xl:absolute xl:left-full xl:mb-0 xl:ml-10 xl:w-44 2xl:ml-14 2xl:w-52">
       <span className="sr-only">Margin note: </span>
       {children}
     </aside>
