@@ -52,6 +52,22 @@ async function CaseStudy({ params }: { params: Promise<{ slug: string }> }) {
           <SplitText as="h1" className="text-display mt-5" text={study.headline.lead} accent={study.headline.accent} />
         )}
         {study.lede && <p className="text-lede mt-8 max-w-[44ch] text-muted">{study.lede}</p>}
+        {study.tldr && (
+          <dl aria-label="In short" className="mt-12 grid max-w-[64rem] gap-x-8 gap-y-6 md:grid-cols-3">
+            {(
+              [
+                ["The problem", study.tldr.problem],
+                ["The decision", study.tldr.decision],
+                ["The result", study.tldr.result],
+              ] as const
+            ).map(([label, text]) => (
+              <div key={label} className="border-t border-line pt-4">
+                <dt className="text-eyebrow text-muted">{label}</dt>
+                <dd className="mt-2">{text}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
         <PlotPoint n={2} className="plot-l bottom-0" />
       </header>
 

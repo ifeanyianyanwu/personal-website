@@ -11,6 +11,11 @@ export const meta = {
   headline: { lead: "99.83% accurate,", accent: "and useless." },
   lede: "Only 492 of 284,807 card transactions in this dataset are fraud. A model that calls every one of them legitimate scores 99.83% accuracy and catches nothing. For a Big Data module, a classmate and I built a pipeline that measures the right thing, compared three tree models, put a price on their mistakes, and explained each fraud call. Then I reread our code against our report and found where they disagree.",
   teaser: "Why a 99.83% accurate fraud model can catch nothing.",
+  tldr: {
+    problem: "Only 1 in 578 transactions is fraud, so a model can score 99.83% accuracy and catch nothing.",
+    decision: "Judge every model on the precision-recall curve, not accuracy, and put a price on each kind of mistake.",
+    result: "XGBoost caught 87 of 98 test frauds at the lowest cost, and rereading the code corrected three claims in our report.",
+  },
 };
 
 <Recipe
