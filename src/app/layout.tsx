@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Caveat, Inter_Tight, Instrument_Serif } from "next/font/google";
 import { Providers } from "@/components/providers";
-import { profile } from "@/content/site";
+import { links, profile } from "@/content/site";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
 
@@ -32,6 +32,20 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
 };
 
+// Tells search engines who the site is about. Location and email are left out on purpose.
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${siteUrl}/#person`,
+  name: profile.name,
+  url: siteUrl,
+  image: new URL(profile.portrait.src, siteUrl).href,
+  jobTitle: profile.role,
+  sameAs: [links.linkedin, links.github],
+  alumniOf: { "@type": "CollegeOrUniversity", name: "University of Wolverhampton" },
+  knowsAbout: ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "PostgreSQL", "Supabase"],
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -41,6 +55,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       {/* suppressHydrationWarning: extensions like Grammarly add attributes to <body> before React loads */}
       <body suppressHydrationWarning className="flex min-h-full flex-col bg-bg text-fg">
+        <script
+          type="application/ld+json"
+          // Escape "<" so the JSON can never close the script tag early.
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }}
+        />
         <Providers>{children}</Providers>
       </body>
     </html>
