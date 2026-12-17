@@ -11,6 +11,11 @@ export const meta = {
   headline: { lead: "Friends found by", accent: "what you love." },
   lede: "Finding people who share a niche hobby is hard on platforms built around follower counts, and there's no clear path from \"I enjoy this\" to \"I'd like to talk to someone else who does\". For my final-year project I designed and built ConnectHub alone: a social PWA that recommends people and communities by blending exact hobby overlap with Gemini embedding similarity, with realtime messaging and push notifications.",
   teaser: "How one auth call kept logging people out of an installed PWA.",
+  tldr: {
+    problem: "People with niche hobbies struggle to find each other on apps built around follower counts.",
+    decision: "Rank matches 60% on shared hobbies, which the app can explain, and 40% on AI embeddings, which catch related interests named differently.",
+    result: "All 24 test cases passed and messages arrived in under a second, in my own testing.",
+  },
 };
 
 <Recipe

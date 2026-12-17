@@ -26,6 +26,8 @@ export type WorkMeta = {
   lede?: string;
   /** One line under the title when this is the "Next case study". */
   teaser?: string;
+  /** Long case studies: the story in three lines, shown under the lede. */
+  tldr?: { problem: string; decision: string; result: string };
 };
 
 export type WorkEntry = WorkMeta & { slug: string };
