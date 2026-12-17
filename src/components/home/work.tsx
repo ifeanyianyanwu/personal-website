@@ -17,7 +17,7 @@ export function Work() {
         <div>
           <p className="text-eyebrow text-muted">Selected work · served three ways</p>
           <h2 className="text-headline mt-4 max-w-[14ch]">
-            Real users. <em className="text-accent">Real numbers.</em>
+            Real problems. <em className="inline-block text-accent">Real results.</em>
           </h2>
         </div>
         <LinkArrow href="/work">All projects</LinkArrow>
