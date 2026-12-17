@@ -67,10 +67,11 @@ export function SplitText({
         transition={{ staggerChildren: 0.06, delayChildren: introPlaying ? delay + 1.1 : delay }}
       >
         {all.map(({ w, accent }, i) => (
-          <span key={i} className="inline-block overflow-hidden pb-[0.08em] align-bottom">
+          // The padding keeps descenders (y, p) inside the mask; the negative margin keeps the line height as it was.
+          <span key={i} className="-mb-[0.14em] inline-block overflow-hidden pb-[0.22em] align-bottom">
             <m.span
               className={`inline-block ${accent ? "italic text-accent" : ""}`}
-              variants={{ hidden: { y: "110%" }, show: { y: 0 } }}
+              variants={{ hidden: { y: "135%" }, show: { y: 0 } }}
               transition={{ duration: 1, ease }}
             >
               {w}

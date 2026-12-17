@@ -9,9 +9,13 @@ const nextConfig: NextConfig = {
     agentUpgrade: "security",
   },
   pageExtensions: ["ts", "tsx", "mdx"],
-  // The quick read moved from /brief to /, the default view. Temporary, so the default can change again.
   async redirects() {
-    return [{ source: "/brief", destination: "/", permanent: false }];
+    return [
+      // The quick read moved from /brief to /, the default view. Temporary, so the default can change again.
+      { source: "/brief", destination: "/", permanent: false },
+      // The post was rewritten and renamed.
+      { source: "/journal/head-down-noise-off", destination: "/journal/action-precedes-clarity", permanent: true },
+    ];
   },
   turbopack: {
     rules: {
