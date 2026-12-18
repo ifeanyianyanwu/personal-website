@@ -94,7 +94,7 @@ In testing, messages arrived in under a second and push notifications in under t
 
 <Chapter n="06" title={<>It passed its tests. <em>Then I reviewed it.</em></>}>
 
-Every functional requirement had its own test case, run on a preview deployment in Chrome and iOS Safari, and all 24 passed. I also tried cross-user queries from the browser console (blocked by row-level security) and script injection in posts (escaped). Five people worked through set tasks, and all of them finished every task. What tripped them up: no way to withdraw a connection request (two sent one by mistake), an unlabelled filter icon, no upload progress, and vague error messages.
+Every functional requirement had its own test case, run on a preview deployment in Chrome and iOS Safari, and all 24 passed. I also tried cross-user queries from the browser console (blocked by row-level security) and script injection in posts (escaped). Five people worked through set tasks, and all of them finished every task. I also scored the app against Nielsen's ten usability heuristics. Nine of the ten turned up at least one issue, and two were serious: no way to withdraw a connection request (two testers sent one by mistake), and messaging errors that showed a bare "500" with no way to retry. The rest were smaller: an unlabelled filter icon, no upload progress, and no warning before leaving a half-written post.
 
 Months after I handed it in, I reviewed the code again and found holes the tests never looked for. The notification actions trusted the IDs the browser sent, so anyone could fake who a notification came from. The email confirmation route would redirect to another site. And an unused accept action let any user accept any connection request.
 
