@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Analytics } from "@vercel/analytics/next";
-import { CopyEmail } from "@/components/copy-email";
+import { ContactForm } from "@/components/contact-form";
 import { ThemeToggle } from "@/components/nav";
 import { ViewSwitch } from "@/components/view-switch";
 import { Year } from "@/components/year";
@@ -91,7 +91,12 @@ export default async function Brief() {
             <p className="text-lede">{brief.intro}</p>
             <p>{brief.proof}</p>
             <div className="mt-1 flex flex-wrap items-center gap-2.5">
-              <CopyEmail className="bg-cta text-cta-fg max-sm:w-full" />
+              <a
+                href="#contact"
+                className="inline-flex h-12 items-center justify-center rounded-full bg-cta px-6 text-[0.95rem] font-semibold text-cta-fg transition hover:opacity-90 max-sm:w-full"
+              >
+                Message me
+              </a>
               <a
                 href={links.cv}
                 className="inline-flex h-12 items-center justify-center rounded-full border border-line-strong px-6 text-[0.95rem] font-medium transition hover:border-fg/50 max-sm:w-full"
@@ -166,11 +171,8 @@ export default async function Brief() {
           <h2 className="font-serif text-[clamp(2.5rem,5vw,3.25rem)] leading-[1.04] tracking-[-0.02em]">
             {contact.headline.lead} {contact.headline.accent}
           </h2>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3 font-semibold">
-            <a href={`mailto:${profile.email}`} className="text-lg break-all underline decoration-current/30 underline-offset-4 hover:decoration-current">
-              {profile.email}
-            </a>
-            <CopyEmail className="bg-on-sky text-sky max-sm:w-full" />
+          <ContactForm className="mt-2" />
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 font-semibold">
             <a href={links.linkedin} target="_blank" rel="noreferrer" className="underline decoration-current/30 underline-offset-4 hover:decoration-current">LinkedIn</a>
             <a href={links.github} target="_blank" rel="noreferrer" className="underline decoration-current/30 underline-offset-4 hover:decoration-current">GitHub</a>
             <a href={links.cv} className="underline decoration-current/30 underline-offset-4 hover:decoration-current">CV (PDF)</a>
