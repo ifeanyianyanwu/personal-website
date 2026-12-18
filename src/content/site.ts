@@ -72,7 +72,7 @@ export const checks = {
     {
       slug: "codesprintmt",
       title: "Know every line.",
-      body: "I built a hackathon project in a day with AI tools and checked each change before keeping it. Days later, the judges asked me to explain my code, and I could.",
+      body: "I built a hackathon project in a day with AI tools and checked each change before keeping it. About ten days later, the judges asked me to explain my code, and I could.",
     },
     {
       slug: "connecthub",
@@ -164,7 +164,7 @@ export const chapters = [
     id: "plot",
     num: "03",
     title: "For the plot.",
-    body: "I plan my weeks carefully and still say yes to the unexpected. In a busy week I saw CodeSprintMT on Instagram, felt underprepared, and signed up before I could overthink it. I expected a rough build and finished a good one, and a few weeks later the email came: top 10, through to the finals. New dishes, tennis and the sketchbook get the same yes.",
+    body: "I plan my weeks carefully and still say yes to the unexpected. In a busy week I saw CodeSprintMT on Instagram, felt underprepared, and signed up before I could overthink it. I expected a rough build and finished a good one. About ten days later, the email came: I'd made the top 10, and the judges wanted me to walk them through my code. New dishes, tennis and the sketchbook get the same yes.",
   },
 ] as const;
 
