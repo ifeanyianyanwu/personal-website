@@ -17,7 +17,6 @@ export const profile = {
     "Full-stack engineer shipping TypeScript products end to end, from the interface to the API behind it. Now building the events platform at LetsDap, from Malta.",
   note: "that's me, probably thinking about the next dish I want to cook",
   signature: "For the plot.",
-  email: "anyanwuifeanyi001@gmail.com",
   portrait: { src: "/images/portrait-2026-11.jpg", alt: "Portrait of Ifeanyi Anyanwu" },
 };
 

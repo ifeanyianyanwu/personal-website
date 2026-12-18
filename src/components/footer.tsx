@@ -3,6 +3,7 @@ import { contact, links, nav, profile } from "@/content/site";
 import { LinkArrow } from "@/components/ui";
 import { Year } from "@/components/year";
 import { PlotPoint } from "@/components/plot-point";
+import { ContactForm } from "@/components/contact-form";
 
 export function Footer() {
   return (
@@ -17,13 +18,9 @@ export function Footer() {
           <PlotPoint n={997} className="plot-in-l -top-16" />
           <PlotPoint n={998} className="plot-in-l top-1/2" />
           <span aria-hidden data-plot={999} className="size-4 shrink-0 rounded-full bg-on-sky" />
-          <a
-            href={`mailto:${profile.email}`}
-            className="text-title min-w-0 break-all border-b-2 border-current pb-1.5 transition hover:opacity-80 max-md:text-[1.2rem]"
-          >
-            {profile.email}
-          </a>
+          <p className="text-title max-md:text-[1.2rem]">Send me a message</p>
         </div>
+        <ContactForm className="mt-10 md:ml-12" />
 
         <div className="mt-28 flex flex-col gap-8 border-t border-on-sky/20 pt-8 md:flex-row md:items-end md:justify-between">
           <ul className="flex flex-wrap gap-x-8 gap-y-3 text-[0.95rem]">
