@@ -18,7 +18,7 @@ export const profile = {
   note: "that's me, probably thinking about the next dish I want to cook",
   signature: "For the plot.",
   email: "anyanwuifeanyi001@gmail.com",
-  portrait: { src: "/images/portrait-2026-11-full.jpg", alt: "Portrait of Ifeanyi Anyanwu" },
+  portrait: { src: "/images/portrait-2026-11.jpg", alt: "Portrait of Ifeanyi Anyanwu" },
 };
 
 export const links = {
@@ -43,10 +43,10 @@ export const marquee = [
 ] as const;
 
 export const timeline = [
-  { year: "2019", label: "Pharmacy wasn't it" },
+  { year: "2019", label: "Started microbiology" },
   { year: "2020", label: "A mentor, then Aptech" },
   { year: "2022", label: "First production code" },
-  { year: "2025", label: "Moved to Malta" },
+  { year: "2025", label: "First solo full-stack app" },
   { year: "2026", label: "First Class · Top 10" },
 ] as const;
 
@@ -153,19 +153,19 @@ export const chapters = [
     id: "screwdrivers",
     num: "01",
     title: "Screwdrivers first.",
-    body: "I fixed extension cords, voltage stabilizers and standing fans. Gadgets too far gone to fix, I opened up for their small motors, and built toy fans and toy cars from them. Pharmacy was the expected path and microbiology the fallback. A mentor pointed me to software, and I chose the thing I loved.",
+    body: "I fixed extension cords, voltage stabilizers and standing fans. Gadgets too far gone to fix, I opened up for their small motors, and built toy fans and toy cars from them. Later, a mentor pointed me to software, and I chose the thing I loved.",
   },
   {
     id: "shipping",
     num: "02",
     title: "Shipping since 2022.",
-    body: "Fintech, marketplaces, events and education, from the interface to the API behind it. I also waited tables, where I was the one they called for the heavy lifting. Pace and people, learned early.",
+    body: "Fintech, marketplaces, events and education, from the interface to the API behind it.",
   },
   {
     id: "plot",
     num: "03",
     title: "For the plot.",
-    body: "I plan my weeks carefully and still say yes to the unexpected. In a busy week I saw CodeSprintMT on Instagram, felt underprepared, and signed up before I could overthink it. It landed on my day off, the morning after a waiting shift. I expected a rough build and finished a good one, and a few weeks later the email came: top 10, through to the finals. New dishes, tennis and the sketchbook get the same yes.",
+    body: "I plan my weeks carefully and still say yes to the unexpected. In a busy week I saw CodeSprintMT on Instagram, felt underprepared, and signed up before I could overthink it. I expected a rough build and finished a good one, and a few weeks later the email came: top 10, through to the finals. New dishes, tennis and the sketchbook get the same yes.",
   },
 ] as const;
 
@@ -182,7 +182,7 @@ export const faq = [
   { q: "What are you looking for?", a: "Engineering roles and collaborations on ambitious products, the kind that push what software can do." },
   {
     q: "Do you actually cook?",
-    a: "Yes, and I'll cook just about anything. From home, things like jollof rice, fried rice, rice and stew, ofe akwu with rice, and fufu with Nigerian soups. Beyond that, stir-fries with plenty of chopping, international dishes I want to try and recipes of my own. Pasta is still my favourite.",
+    a: "Yes, and I'll cook just about anything: Nigerian classics, dishes I want to try and recipes of my own. Pasta is still my favourite.",
   },
   {
     q: "What does “for the plot” mean?",
@@ -242,15 +242,13 @@ export const about = {
   short:
     "3+ years shipping production TypeScript. Frontend-strong, with NestJS, Node and Express on the back. First Class BSc, top 10 at CodeSprintMT 2026.",
   story: [
-    { year: "Early", kind: "Life", title: "Screwdrivers first.", body: "Growing up in Nigeria, I fixed extension cords, voltage stabilizers and standing fans. Gadgets too far gone to fix, I opened up for their small motors, and built toy fans and toy cars from them." },
-    { year: "2019", kind: "Study", title: "Not pharmacy.", body: "Pharmacy was the expected path. When it didn't happen, I started microbiology instead." },
+    { year: "Early", kind: "Life", title: "Screwdrivers first.", body: "Growing up, I fixed extension cords, voltage stabilizers and standing fans. Gadgets too far gone to fix, I opened up for their small motors, and built toy fans and toy cars from them." },
     { year: "2020", kind: "Study", title: "A mentor, then Aptech.", body: "Covid closed everything. A senior engineer pointed me to software, and I chose the thing I loved. Advanced Diploma, Distinction." },
     { year: "2022", kind: "Work", title: "First production code.", body: "Meksoft: straight into a live React codebase, learning on the fly. The transcript system I helped build is still used by a university today.", href: "/work/meksoft" },
     { year: "2023", kind: "Work", title: "Fast is a feature.", body: "DEIMR: moved a live marketplace from React to Next.js and took page loads from 9 to 15s down to about 1.5s. Mentored two interns.", href: "/work/deimr" },
     { year: "2024", kind: "Work", title: "Cards, wallets, tests.", body: "MoneyPigeon: built the frontend of a pre-launch crypto lending platform with virtual debit cards from scratch, helped shape its product and design, and took tests from 0% to 75%.", href: "/work/moneypigeon" },
-    { year: "Along the way", kind: "Life", title: "Pace and people.", body: "I also waited tables. I was usually the one they called for the heavy lifting." },
-    { year: "2025", kind: "Life", title: "Malta.", body: "Moved to finish my degree. Screen Guide went live, and I built the BabaPlug blog for a client.", href: "/work/screen-guide" },
-    { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated on 13 November 2026 with First Class Honours, placed top 10 solo at CodeSprintMT, and started part-time at LetsDap.", href: "/work/codesprintmt" },
+    { year: "2025", kind: "Work", title: "Solo, end to end.", body: "Screen Guide went live, my first full-stack app built alone, and I built the BabaPlug blog for a client.", href: "/work/screen-guide" },
+    { year: "2026", kind: "Award", title: "First Class. Top 10.", body: "Graduated with First Class Honours, placed top 10 solo at CodeSprintMT, and started part-time at LetsDap.", href: "/work/codesprintmt" },
   ],
   roles: [
     {
@@ -329,9 +327,8 @@ export const about = {
     { what: "The sketchbook", note: "reopening" },
     { what: "Music, all over the place", note: "always on" },
   ],
-  /** What I live by: faith first, then the two mottos (Latin ones get `lang="la"`). */
+  /** What I live by: two mottos (Latin ones get `lang="la"`). */
   creed: [
-    { line: "Jesus is King.", meaning: "I've made it this far because of Him." },
     { line: "Amor fati.", latin: true, meaning: "Love of fate. Take the good and the bad as one whole, and treat all of it as a lesson." },
     { line: "Virtus vincit aurum.", latin: true, meaning: "Virtue beats gold. Character and integrity before money." },
   ],

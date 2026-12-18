@@ -107,7 +107,7 @@ export default function About() {
             </div>
           </article>
           <Record eyebrow="BSc (Hons) Computer Science" lead="First" accent="Class.">
-            University of Wolverhampton, delivered by STC Higher Education, Malta. Awarded 17 June 2026.
+            University of Wolverhampton, delivered by STC Higher Education, Malta. 2026.
           </Record>
           <Record eyebrow="Advanced Diploma, Software Engineering" accent="Distinction.">
             Aptech Computer Education, Nigeria. May 2020 to Feb 2023.
