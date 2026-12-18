@@ -7,7 +7,7 @@ import { links } from "@/content/site";
 const initial: ContactState = { status: "idle" };
 
 const field =
-  "w-full border-b-2 border-current/40 bg-transparent pb-2 pt-1 text-lg transition placeholder:text-current/45 focus:border-current";
+  "field-line w-full border-b-2 border-current/40 bg-transparent pb-2 pt-1 text-lg transition placeholder:text-current/45";
 
 /** Contact form for the baby blue footers. Colors come from the surface (`text-on-sky`). */
 export function ContactForm({ className = "" }: { className?: string }) {

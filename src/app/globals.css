@@ -256,6 +256,22 @@ body {
   --ring: var(--cta-fg);
 }
 
+/*
+ * Underline fields (the contact form) show focus on their own line instead of a ring:
+ * the line turns solid and grows to 3px. A box around a field that is only a line
+ * reads as a second border. Forced-colors mode drops box shadows, so it keeps an outline.
+ */
+.field-line:focus-visible {
+  outline: none;
+  border-bottom-color: currentColor;
+  box-shadow: 0 1px 0 0 currentColor;
+}
+@media (forced-colors: active) {
+  .field-line:focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .intro {
     display: none;
